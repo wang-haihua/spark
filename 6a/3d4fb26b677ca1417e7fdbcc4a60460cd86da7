@@ -1,0 +1,19 @@
+core/src/test/scala/org/apache/spark/scheduler/MapStatusChecksumSuite.scala
+  s_b3006abe93886a::t_51956baf2adb18 96,99,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a3d4fb26b677ca1417e7fdbcc4a60460cd86da7",
+  "prompts": {},
+  "sessions": {
+    "s_b3006abe93886a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a93-af68-7393-8ab0-adf4178a3bb2",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
