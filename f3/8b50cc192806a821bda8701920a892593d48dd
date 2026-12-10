@@ -37,6 +37,14 @@ core/src/test/scala/org/apache/spark/MapOutputTrackerSuite.scala
         "model": "claude-opus-5"
       },
       "human_author": null
+    },
+    "s_b3006abe93886a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a93-af68-7393-8ab0-adf4178a3bb2",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
     }
   }
 }
