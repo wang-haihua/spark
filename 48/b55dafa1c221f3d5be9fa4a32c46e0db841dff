@@ -1,0 +1,14 @@
+core/src/test/scala/org/apache/spark/scheduler/MapStatusChecksumSuite.scala
+  h_51b670f7246921 96,99,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48b55dafa1c221f3d5be9fa4a32c46e0db841dff",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
