@@ -1,0 +1,27 @@
+core/src/test/scala/org/apache/spark/MapOutputTrackerSuite.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 40,62,600-607,619-627,629-631,633-636,638-648,650-666
+core/src/main/scala/org/apache/spark/scheduler/MapStatus.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 70-72,193,293,308,330
+core/src/test/scala/org/apache/spark/scheduler/MapStatusChecksumSuite.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 35-37,78,101-106,108,141,151,165-169,278
+core/src/main/scala/org/apache/spark/scheduler/MapStatusChecksum.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 28,32-35,50,61,83
+core/src/main/scala/org/apache/spark/internal/config/package.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 2066-2070,2078-2079,2081,2086
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b7b5c8547d3130d103cb537544f4ad9106931d2",
+  "prompts": {},
+  "sessions": {
+    "s_b3006abe93886a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a93-af68-7393-8ab0-adf4178a3bb2",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
