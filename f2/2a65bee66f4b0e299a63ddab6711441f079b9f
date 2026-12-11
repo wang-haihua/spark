@@ -1,0 +1,30 @@
+core/src/main/scala/org/apache/spark/scheduler/MapStatusChecksum.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 28,32-35,50,61,83
+core/src/main/scala/org/apache/spark/internal/config/package.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 2066-2070,2078,2081,2086
+  s_b3006abe93886a::t_215506ca4f75f0 2079,2087
+core/src/test/scala/org/apache/spark/MapOutputTrackerSuite.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 40,62,600-603,605-607,619-627,629-631,633-636,638-648,650-666
+  s_b3006abe93886a::t_215506ca4f75f0 604
+core/src/main/scala/org/apache/spark/scheduler/MapStatus.scala
+  s_b3006abe93886a::t_c13db3da7bdd04 70-72,193,293,308,330
+core/src/test/scala/org/apache/spark/scheduler/MapStatusChecksumSuite.scala
+  s_b3006abe93886a::t_215506ca4f75f0 102-103
+  s_b3006abe93886a::t_c13db3da7bdd04 35-37,78,101,104-108,110,143,153,167-171,280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f22a65bee66f4b0e299a63ddab6711441f079b9f",
+  "prompts": {},
+  "sessions": {
+    "s_b3006abe93886a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a93-af68-7393-8ab0-adf4178a3bb2",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": null
+    }
+  }
+}
